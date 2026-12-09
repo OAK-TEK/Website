@@ -2,11 +2,11 @@
 
 > OAK TEK is an independent app studio based in Dubai, United Arab Emirates. We build focused mobile apps that solve everyday problems in hobbies. Legal entity: OAK TEK - FZCO.
 
-We hit road bumps in our own hobbies, so we build the apps we wish existed, then we share them. Open Chord is live on Google Play and the App Store. LootPick is live on Android and on the web at https://lootpick.quest. LootPick is coming to iOS soon.
+We hit road bumps in our own hobbies, so we build the apps we wish existed, then we share them. Open Chord is live on Google Play and the App Store. LootPick is live on Android, iOS and on the web at https://lootpick.quest.
 
 ## Products
 
-- [LootPick](https://oaktek.org/lootpick/): Game price tracker. Add games to a watchlist, LootPick tracks prices across digital stores and notifies you when the deal is right. Every game gets a Buy Now Score from 0 to 100 with a Buy Now, Watch It or Wait verdict. Free to start. Live on Android and web, iOS coming soon.
+- [LootPick](https://oaktek.org/lootpick/): Game price tracker. Add games to a watchlist, LootPick tracks prices across digital stores and notifies you when the deal is right. Every game gets a Buy Now Score from 0 to 100 with a Buy Now, Watch It or Wait verdict. Free to start. Live on Android, iOS and web.
 - [Open Chord](https://oaktek.org/openchord/): Free guitar learning app for beginners. Chord diagrams, tuner, scales, modes, riffs, and ear training. No subscription and no paywalls; supported by ads. Learning progress is stored locally on device; anonymous usage analytics can be turned off in the app. Live now on Google Play at https://play.google.com/store/apps/details?id=com.oaktek.openchord and on the App Store at https://apps.apple.com/ae/app/open-chord-learn-guitar/id6802785798.
 
 ## Pages
@@ -37,6 +37,8 @@ We hit road bumps in our own hobbies, so we build the apps we wish existed, then
 
 Google Play (Open Chord): https://play.google.com/store/apps/details?id=com.oaktek.openchord
 App Store (Open Chord): https://apps.apple.com/ae/app/open-chord-learn-guitar/id6802785798
+Google Play (LootPick): https://play.google.com/store/apps/details?id=quest.lootpick.app
+App Store (LootPick): https://apps.apple.com/ae/app/lootpick-game-tracker/id6819374077
 Email: oaktechnologiesfze@gmail.com
 LinkedIn: https://www.linkedin.com/company/oak-tek
 Instagram: @lootpick_app, @openchord_app
