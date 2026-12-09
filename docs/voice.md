@@ -49,7 +49,7 @@ terminology on its page.
 | State | Say |
 |---|---|
 | Live on the stores | "Out now on Android and iOS." |
-| Live on some platforms | "Live on Android and web, iOS coming soon." |
+| Live on some platforms | "Live on Android and web, iOS coming soon." (use only for an app that is genuinely part-live) |
 | Not live | "Coming soon". No date, no "in review", no countdown |
 | Free | "Free, no subscription" only when true. Open Chord is supported by ads |
 
