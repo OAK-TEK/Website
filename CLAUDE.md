@@ -75,7 +75,8 @@ to find them all.
 - **Open Chord:** live on Android and iOS.
   Play `https://play.google.com/store/apps/details?id=com.oaktek.openchord`,
   App Store `https://apps.apple.com/ae/app/open-chord-learn-guitar/id6802785798`.
-- **LootPick:** live on Android and the web (`https://lootpick.quest`), iOS coming soon.
+- **LootPick:** live on Android, iOS and the web (`https://lootpick.quest`).
+  App Store `https://apps.apple.com/ae/app/lootpick-game-tracker/id6819374077`.
   Play `https://play.google.com/store/apps/details?id=quest.lootpick.app`.
 - Social: Instagram `lootpick_app`, `openchord_app`; X `LootPick_app`, `OpenChord_app`;
   TikTok `@lootpick.quest`; LinkedIn `company/oak-tek`.
