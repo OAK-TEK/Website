@@ -45,10 +45,20 @@
       + '?subject=' + encodeURIComponent('Website message from ' + name)
       + '&body=' + encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
   }
+  var ar = document.documentElement.lang === 'ar';
+  var msg = ar ? {
+    sending: 'جارٍ الإرسال...',
+    ok: 'شكرًا لك. وصلت رسالتك وسنرد عليك بالبريد الإلكتروني.',
+    fail: 'تعذّر الإرسال من هنا، لذا سنفتح تطبيق البريد لديك.'
+  } : {
+    sending: 'Sending...',
+    ok: 'Thank you. Your message has been sent, and we will reply by email.',
+    fail: 'We could not send that here, so we are opening your email app instead.'
+  };
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     button.disabled = true;
-    status.textContent = 'Sending...';
+    status.textContent = msg.sending;
     fetch(form.getAttribute('action'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
@@ -56,9 +66,9 @@
     }).then(function (r) {
       if (!r.ok) throw new Error(r.status);
       form.reset();
-      status.textContent = 'Thank you. Your message has been sent, and we will reply by email.';
+      status.textContent = msg.ok;
     }).catch(function () {
-      status.textContent = 'We could not send that here, so we are opening your email app instead.';
+      status.textContent = msg.fail;
       mailto();
     }).then(function () { button.disabled = false; });
   });

@@ -62,22 +62,34 @@
     else stopGA();
   }
 
+  var AR = document.documentElement.lang === 'ar';
+  var S = AR ? {
+    label: 'إعدادات ملفات تعريف الارتباط', title: 'ملفات تعريف الارتباط',
+    text: 'نستخدم Google Analytics لعدّ الزيارات. لا يُحمَّل إلا إذا قبلت، ولا يُرسَل شيء إلى Google قبل ذلك. ' +
+      'يمكنك تغيير اختيارك في أي وقت من «إعدادات ملفات تعريف الارتباط» في أسفل الصفحة. اطّلع على ',
+    link: 'إشعار الخصوصية (بالإنجليزية)', reject: 'رفض', accept: 'قبول'
+  } : {
+    label: 'Cookie settings', title: 'Cookies',
+    text: 'We use Google Analytics to count visits. It loads only if you accept, and nothing is sent to Google before that. ' +
+      'You can change your choice any time under Cookie settings in the footer. See our ',
+    link: 'privacy notice', reject: 'Reject', accept: 'Accept'
+  };
+
   function banner(existing) {
     var old = document.getElementById('lp-consent');
     if (old) old.remove();
     var d = document.createElement('div');
     d.id = 'lp-consent';
     d.setAttribute('role', 'dialog');
-    d.setAttribute('aria-label', 'Cookie settings');
+    d.setAttribute('aria-label', S.label);
     d.className = 'consent';
     d.innerHTML =
-      '<strong class="consent__title">Cookies</strong>' +
-      '<p class="consent__text">We use Google Analytics to count visits. It loads only if you accept, and nothing is sent to Google before that. ' +
-      'You can change your choice any time under Cookie settings in the footer. See our ' +
-      '<a href="/legal/oaktek/privacy/">privacy notice</a>.</p>' +
+      '<strong class="consent__title">' + S.title + '</strong>' +
+      '<p class="consent__text">' + S.text +
+      '<a href="/legal/oaktek/privacy/">' + S.link + '</a>.</p>' +
       '<div class="consent__actions">' +
-      '<button type="button" id="lp-reject" class="btn btn--outline-light">Reject</button>' +
-      '<button type="button" id="lp-accept" class="btn btn--primary">Accept</button>' +
+      '<button type="button" id="lp-reject" class="btn btn--outline-light">' + S.reject + '</button>' +
+      '<button type="button" id="lp-accept" class="btn btn--primary">' + S.accept + '</button>' +
       '</div>';
     document.body.appendChild(d);
     function choose(v) {
