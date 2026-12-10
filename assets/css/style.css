@@ -717,7 +717,7 @@ h1, h2, h3, h4 {
 
 .footer__social {
   display: inline-flex; align-items: center; justify-content: center;
-  width: 36px; height: 36px; border-radius: 9px;
+  width: 44px; height: 44px; border-radius: 10px;
   background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.8);
   transition: background 0.2s, color 0.2s, transform 0.15s;
   flex-shrink: 0;
@@ -903,3 +903,7 @@ html[lang="ar"] .footer__brand-name span { letter-spacing: 0.2em; }
 }
 [dir="rtl"] .contact-form input[type="email"] { direction: ltr; text-align: right; }
 [dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
+
+.legal__back a { display: inline-flex; align-items: center; min-height: 44px; }
+.hero-card__tagline { display: block; }
+.footer__cookie { font-size: 0.78rem; text-underline-offset: 2px; }

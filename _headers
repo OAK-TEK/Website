@@ -10,3 +10,6 @@
 
 /app-ads.txt
   Content-Type: text/plain; charset=utf-8
+
+/ar/*
+  Content-Language: ar
