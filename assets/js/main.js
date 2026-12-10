@@ -22,15 +22,42 @@
   });
 })();
 
-// ===== SPOTLIGHT CARD =====
+// ===== HERO SPOTLIGHT (rotating app cards) =====
 (function () {
-  var card = document.getElementById('spotlight-card');
-  if (!card) return;
-  card.addEventListener('mousemove', function (e) {
-    var r = card.getBoundingClientRect();
-    card.style.setProperty('--x', (e.clientX - r.left) + 'px');
-    card.style.setProperty('--y', (e.clientY - r.top) + 'px');
+  var root = document.getElementById('spotlight');
+  if (!root) return;
+  root.querySelectorAll('.hero-card').forEach(function (card) {
+    card.addEventListener('mousemove', function (e) {
+      var r = card.getBoundingClientRect();
+      card.style.setProperty('--x', (e.clientX - r.left) + 'px');
+      card.style.setProperty('--y', (e.clientY - r.top) + 'px');
+    });
   });
+  var slides = [].slice.call(root.querySelectorAll('.spotlight__slide'));
+  var dots = [].slice.call(root.querySelectorAll('.spotlight__dot'));
+  var toggle = root.querySelector('.spotlight__toggle');
+  var controls = root.querySelector('.spotlight__controls');
+  var i = 0, held = false;
+  // Reduced motion: start paused, the visitor can still switch by hand.
+  var paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(n) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach(function (s, k) { s.classList.toggle('is-active', k === i); s.tabIndex = k === i ? 0 : -1; });
+    dots.forEach(function (d, k) { d.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+  }
+  function sync() {
+    toggle.classList.toggle('is-paused', paused);
+    toggle.setAttribute('aria-label', toggle.getAttribute(paused ? 'data-play' : 'data-pause'));
+  }
+  controls.hidden = false;
+  sync();
+  dots.forEach(function (d, k) { d.addEventListener('click', function () { show(k); }); });
+  toggle.addEventListener('click', function () { paused = !paused; sync(); });
+  root.addEventListener('mouseenter', function () { held = true; });
+  root.addEventListener('mouseleave', function () { held = false; });
+  root.addEventListener('focusin', function () { held = true; });
+  root.addEventListener('focusout', function () { held = false; });
+  setInterval(function () { if (!paused && !held) show(i + 1); }, 6000);
 })();
 
 // ===== CONTACT FORM (Netlify Forms, mailto as the fallback) =====
