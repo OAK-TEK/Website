@@ -14,7 +14,8 @@
   <url><loc>https://oaktek.org/blog/agree-on-a-game-to-play-together/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://oaktek.org/blog/problems-open-chord-solves/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://oaktek.org/blog/how-to-track-game-prices/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://oaktek.org/contact/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://oaktek.org/contact/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority><xhtml:link rel="alternate" hreflang="en" href="https://oaktek.org/contact/"/><xhtml:link rel="alternate" hreflang="ar" href="https://oaktek.org/ar/contact/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://oaktek.org/contact/"/></url>
+  <url><loc>https://oaktek.org/ar/contact/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.5</priority><xhtml:link rel="alternate" hreflang="en" href="https://oaktek.org/contact/"/><xhtml:link rel="alternate" hreflang="ar" href="https://oaktek.org/ar/contact/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://oaktek.org/contact/"/></url>
   <url><loc>https://oaktek.org/legal/</loc><lastmod>2026-08-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://oaktek.org/legal/openchord/privacy/</loc><lastmod>2026-10-03</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://oaktek.org/legal/openchord/terms/</loc><lastmod>2026-10-03</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
