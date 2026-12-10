@@ -880,3 +880,24 @@ html[lang="ar"] .footer__brand-name span { letter-spacing: 0.2em; }
 [dir="rtl"] .about-blockquote { border-left: 0; border-right: 3px solid var(--gold); padding-left: 0; padding-right: 1.4rem; }
 [dir="rtl"] .faq__q, [dir="rtl"] .faq__a { text-align: right; }
 @media (max-width: 768px) { [dir="rtl"] .product-detail__subtitle { margin-right: 0; } }
+
+/* ===== LANGUAGE SWITCHER ===== */
+.nav__lang { display: flex; align-items: center; margin-inline-start: 0.5rem; padding-inline-start: 0.75rem; border-inline-start: 1px solid rgba(255,255,255,0.2); }
+.nav__lang a { display: flex; align-items: center; gap: 0.45rem; border: 1px solid rgba(255,255,255,0.25); }
+.nav__lang svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.6; flex-shrink: 0; }
+.nav__lang a > span { display: inline-flex; align-items: center; gap: 0.45rem; }
+.nav__lang a::before { content: none; }
+@media (max-width: 768px) {
+  /* Menu row like a settings list: small label at the start, language at the end. */
+  .nav__lang { display: block; margin: 0.5rem 0 0; padding: 0.4rem 0 0; border-inline-start: 0; border-top: 1px solid rgba(255,255,255,0.12); }
+  .nav__lang a { justify-content: space-between; border: 0; border-radius: 8px; text-align: start; }
+  .nav__lang a::before { content: attr(data-label); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.55); }
+}
+
+/* ===== PRESS AND LIFT FEEDBACK ===== */
+.btn--primary:hover { box-shadow: 0 6px 16px color-mix(in srgb, var(--gold) 35%, transparent); }
+.store-cta:active { transform: translateY(0) scale(0.97); }
+.btn:active, .nav__lang a:active { transform: scale(0.97); }
+@media (prefers-reduced-motion: reduce) {
+  .btn:active, .store-cta:active, .nav__lang a:active { transform: none; }
+}
