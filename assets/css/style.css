@@ -864,3 +864,19 @@ h1, h2, h3, h4 {
 /* Blog screenshots */
 .post__shot { margin: 1.5rem auto; max-width: 280px; }
 .post__shot img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--border); }
+
+/* ===== ARABIC (right to left) ===== */
+:root { --font-arabic: 'Noto Sans Arabic', 'Inter', sans-serif; }
+html[lang="ar"] { --font-heading: var(--font-arabic); --font-body: var(--font-arabic); }
+/* Letter spacing and capitals break Arabic joining; keep them only on the Latin wordmark. */
+html[lang="ar"] body * { letter-spacing: 0; text-transform: none; }
+html[lang="ar"] .nav__wordmark { letter-spacing: 0.15em; font-family: 'Space Grotesk', sans-serif; }
+html[lang="ar"] .nav__wordmark span { letter-spacing: 0.25em; }
+html[lang="ar"] .footer__brand-name { letter-spacing: 0.1em; font-family: 'Space Grotesk', sans-serif; }
+html[lang="ar"] .footer__brand-name span { letter-spacing: 0.2em; }
+[dir="rtl"] .skip-link { left: auto; right: 1rem; }
+[dir="rtl"] .pillars { text-align: right; }
+[dir="rtl"] .product-detail__subtitle { margin-left: 0; margin-right: calc(54px + 1rem); }
+[dir="rtl"] .about-blockquote { border-left: 0; border-right: 3px solid var(--gold); padding-left: 0; padding-right: 1.4rem; }
+[dir="rtl"] .faq__q, [dir="rtl"] .faq__a { text-align: right; }
+@media (max-width: 768px) { [dir="rtl"] .product-detail__subtitle { margin-right: 0; } }
