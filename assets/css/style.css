@@ -902,3 +902,4 @@ html[lang="ar"] .footer__brand-name span { letter-spacing: 0.2em; }
   .btn:active, .store-cta:active, .nav__lang a:active { transform: none; }
 }
 [dir="rtl"] .contact-form input[type="email"] { direction: ltr; text-align: right; }
+[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
