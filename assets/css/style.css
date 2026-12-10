@@ -852,3 +852,11 @@ h1, h2, h3, h4 {
 .contact-status { margin-top: 0.9rem; font-size: 0.95rem; color: var(--text-muted); min-height: 1.4em; }
 .contact-note { margin-top: 0.9rem; font-size: 0.85rem; color: var(--text-muted); }
 .contact-note a { text-decoration: underline; text-underline-offset: 2px; }
+
+/* ===== 44px TAP-TARGET FLOOR ===== */
+.nav__links a { padding: 0.75rem 1rem; }
+.skip-link { min-height: 44px; }
+.footer__nav a, .footer__email, .footer__privacy { display: inline-flex; align-items: center; min-height: 44px; }
+/* Larger hit area for underlined links without moving the underline. */
+.link-arrow { position: relative; }
+.link-arrow::after { content: ""; position: absolute; inset: -10px -4px; }
