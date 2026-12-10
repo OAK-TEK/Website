@@ -19,6 +19,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OAK TEK">
   <meta property="og:locale" content="ar_AR">
+  <meta property="og:locale:alternate" content="en_US">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="OAK TEK | استوديو تطبيقات مستقل في دبي">
@@ -27,6 +28,12 @@
 
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://oaktek.org/ar/"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Organization", "name": "OAK TEK", "legalName": "OAK TEK - FZCO", "url": "https://oaktek.org", "logo": "https://oaktek.org/assets/img/oak-tek-logo-purple.png", "description": "OAK TEK is an independent app studio based in Dubai building focused apps for everyday hobby problems.", "email": "oaktechnologiesfze@gmail.com", "foundingDate": "2026", "address": {"@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE"}, "sameAs": ["https://www.instagram.com/lootpick_app/", "https://www.instagram.com/openchord_app/", "https://x.com/LootPick_app", "https://x.com/OpenChord_app", "https://www.tiktok.com/@lootpick.quest", "https://www.linkedin.com/company/oak-tek"]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "WebSite", "name": "OAK TEK", "url": "https://oaktek.org/ar/", "inLanguage": "ar"}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -70,15 +77,31 @@
           <p class="hero__ticker hero__ticker--live"><span class="hero__ticker-dot"></span>LootPick وOpen Chord متاحان الآن على Android وiOS. <a href="/ar/products/">شاهد التطبيقات</a></p>
         </div>
 
-        <a href="/ar/lootpick/" class="hero-card" id="spotlight-card">
-          <span class="hero-card__top">
-            <span class="hero-card__label">متاح على Android وiOS والويب</span>
-            <span class="hero-card__badge">S-RANK</span>
-          </span>
-          <img src="/assets/img/lootpick-icon.png" alt="أيقونة تطبيق LootPick" class="hero-card__icon" width="118" height="118">
-          <span class="hero-card__tagline">لا تسأل إن كانت اللعبة في عرض. اسأل إن كان عليك شراؤها.</span>
-          <span class="hero-card__cta">تعرّف على ما يفعله ←</span>
-        </a>
+        <div class="spotlight" id="spotlight" role="group" aria-roledescription="carousel" aria-label="تطبيقاتنا">
+          <div class="spotlight__slides">
+            <a href="/ar/lootpick/" class="hero-card spotlight__slide is-active" id="spotlight-card">
+              <span class="hero-card__top">
+                <span class="hero-card__label">متاح على Android وiOS والويب</span>
+              </span>
+              <img src="/assets/img/lootpick-icon.png" alt="أيقونة تطبيق LootPick" class="hero-card__icon" width="118" height="118">
+              <span class="hero-card__tagline">لا تسأل إن كانت اللعبة في عرض. اسأل إن كان عليك شراؤها.</span>
+              <span class="hero-card__cta">تعرّف على ما يفعله ←</span>
+            </a>
+            <a href="/ar/openchord/" class="hero-card hero-card--oc spotlight__slide" tabindex="-1">
+              <span class="hero-card__top">
+                <span class="hero-card__label">متاح الآن على Android وiOS</span>
+              </span>
+              <img src="/assets/img/openchord-logo.png" alt="شعار Open Chord، ريشة جيتار بأوتار" class="hero-card__icon hero-card__icon--oc" width="177" height="118">
+              <span class="hero-card__tagline">تعلّم الجيتار بلا حساب وبلا اشتراك.</span>
+              <span class="hero-card__cta">شاهد كيف يعمل ←</span>
+            </a>
+          </div>
+          <div class="spotlight__controls" hidden>
+            <button type="button" class="spotlight__btn spotlight__toggle" data-pause="إيقاف التبديل مؤقتًا" data-play="تشغيل التبديل" aria-label="إيقاف التبديل مؤقتًا"><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg></button>
+            <button type="button" class="spotlight__btn spotlight__dot" aria-label="عرض LootPick" aria-current="true"></button>
+            <button type="button" class="spotlight__btn spotlight__dot" aria-label="عرض Open Chord" aria-current="false"></button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -162,8 +185,8 @@
         <li><a href="/ar/">الرئيسية</a></li>
         <li><a href="/ar/products/">المنتجات</a></li>
         <li><a href="/ar/about/">من نحن</a></li>
-        <li><a href="/blog/">المدونة (بالإنجليزية)</a></li>
-        <li><a href="/legal/">القانونية (بالإنجليزية)</a></li>
+        <li><a href="/ar/blog/">المدونة</a></li>
+        <li><a href="/ar/legal/">القانونية</a></li>
         <li><a href="/ar/contact/">تواصل معنا</a></li>
       </ul>
       <div class="footer__right">
@@ -173,7 +196,7 @@
     </div>
     <div class="footer__bottom">
       <span class="footer__copyright">© 2026 OAK TEK - FZCO. جميع الحقوق محفوظة.</span>
-      <a href="/legal/" class="footer__privacy">القانونية والخصوصية (بالإنجليزية)</a>
+      <a href="/ar/legal/" class="footer__privacy">القانونية والخصوصية</a>
       <button type="button" id="cookie-settings" class="footer__privacy footer__cookie">إعدادات ملفات تعريف الارتباط</button>
     </div>
   </footer>

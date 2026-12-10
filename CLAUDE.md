@@ -33,20 +33,26 @@ small script. No framework, no build step, no package manager.
    snippet into a page. Every page keeps the footer `Cookie settings` button
    (`id="cookie-settings"`).
 4. **Colours and fonts come from the tokens** in `assets/css/style.css` `:root`. No ad-hoc
-   hex values in HTML or new CSS. See [docs/theme.md](./docs/theme.md).
+   hex values in HTML or new CSS. LootPick (`--lp-*`) and Open Chord (`--oc-*`) colours
+   appear only inside their product artwork and the hero cards. See
+   [docs/design.md](./docs/design.md) and [docs/theme.md](./docs/theme.md).
 5. **48px is the tap target goal, 44px the floor** on every button and link-as-button.
 6. **Legal text is not authored here.** See "Legal pages" below.
+7. **Every page has an Arabic twin where one exists** (see "Arabic site"). A change to
+   an English page that has a twin is made in both, and the switcher links stay in step.
+8. **Never mention that Arabic is read right to left** in copy (ATK, 2026-12-10).
 
 ## Layout
 
 | Path | What it is |
 |---|---|
 | `index.html`, `about/`, `products/`, `contact/` | Main pages |
+| `ar/` | Arabic twins of the home, products, LootPick, Open Chord, about, contact, blog, legal hub and website privacy pages. Same file layout as the English site |
 | `lootpick/`, `openchord/` | One page per app, with store badges |
 | `blog/` | Blog index and posts, one folder per post |
 | `legal/` | Hub, plus `lootpick/` and `openchord/` documents |
 | `assets/css/style.css`, `assets/css/legal.css` | All styling. `legal.css` is for `/legal/` pages only |
-| `assets/js/main.js` | Mobile nav, spotlight card, contact form |
+| `assets/js/main.js` | Mobile nav, rotating hero spotlight (LootPick and Open Chord), contact form |
 | `consent.js` | Cookie banner and Google Analytics loader |
 | `app-ads.txt` | AdMob seller line. Must stay at the root of `oaktek.org` |
 | `_headers`, `_redirects` | Netlify security headers, and 404s for repo docs (`CLAUDE.md`, `README.md`, `docs/`) |
@@ -88,6 +94,28 @@ to find them all.
   JSON-LD (`operatingSystem`, `downloadUrl`, `sameAs`), `products/` FAQ and `llms.txt`
   together.
 
+## Arabic site
+
+- English is at the root and is `x-default`. Arabic is under `/ar/`, same paths. There
+  is no `/en/` and no automatic redirect by browser language.
+- Arabic pages: `<html lang="ar" dir="rtl">`, canonical and `og:url` on the `/ar/` URL,
+  `hreflang` en, ar and x-default on both twins, both in `sitemap.xml` with `xhtml:link`
+  alternates, Noto Sans Arabic, no letter spacing or uppercase (the CSS resets it).
+- Brand and product names stay Latin, numbers stay Latin digits. Verdict words follow the
+  live Arabic app: اشترِ الآن, راقبها, انتظر. Do not claim Arabic game search.
+- Apps' legal documents stay English and their links carry `(بالإنجليزية)`. The website
+  privacy notice is translated and says the English version governs.
+- Arabic copy is a draft until a native speaker reviews it. Keep wording plain and short.
+- The language switcher is `li.nav__lang`, last in the nav. It goes to the page's twin.
+- `consent.js` and the form messages in `main.js` switch on `<html lang>`.
+
+## Design system
+
+[docs/design.md](./docs/design.md) is the single reference for colour, type, spacing,
+alignment, components (store badges, hero spotlight, language switcher), motion, Arabic
+rules and the pre-merge checks. Read it before touching layout or styling, and update it in
+the same change when you add or alter a component or token. Do not duplicate its rules here.
+
 ## Legal pages
 
 - **Open Chord** (`legal/openchord/*`) mirrors the approved text in
@@ -126,6 +154,6 @@ to find them all.
 
 | Doc | Read it when |
 |---|---|
-| [docs/theme.md](./docs/theme.md) | Colours, fonts, spacing, breakpoints, assets |
-| [docs/design.md](./docs/design.md) | Layout, components, accessibility |
+| [docs/design.md](./docs/design.md) | Any layout, styling, component or Arabic work. The master design reference |
+| [docs/theme.md](./docs/theme.md) | Full token table and contrast notes |
 | [docs/voice.md](./docs/voice.md) | Writing or editing any visible copy |

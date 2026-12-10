@@ -13,6 +13,14 @@
   --text-muted: #5a5a5a;
   --lp-green: #45FF00;
   --lp-green-soft: #6ee06e;
+  --lp-card-from: #0d1a0d;
+  --lp-card-to: #1a2e1a;
+  /* Open Chord palette, from its app (colors.ts). Only for Open Chord artwork and its hero card. */
+  --oc-cream: #FDF6EC;
+  --oc-chocolate: #D2691E;
+  --oc-espresso: #2C1810;
+  --oc-saddle: #8B4513;
+  --oc-amber: #E8A838;
   --border: rgba(0,0,0,0.08);
   --font-heading: 'Space Grotesk', sans-serif;
   --font-body: 'Inter', sans-serif;
@@ -219,7 +227,7 @@ h1, h2, h3, h4 {
 
 /* Hero product card */
 .hero-card {
-  background: linear-gradient(135deg, #0d1a0d 0%, #1a2e1a 100%);
+  background: linear-gradient(135deg, var(--lp-card-from) 0%, var(--lp-card-to) 100%);
   border-radius: 16px; padding: 2rem;
   position: relative; overflow: hidden;
   border: 1px solid rgba(69,255,0,0.15);
@@ -245,11 +253,6 @@ h1, h2, h3, h4 {
   color: rgba(255,255,255,0.5); white-space: nowrap;
 }
 
-.hero-card__badge {
-  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em;
-  color: var(--lp-green); background: rgba(69,255,0,0.1);
-  padding: 0.25rem 0.6rem; border-radius: 4px; white-space: nowrap;
-}
 
 .hero-card__icon {
   width: 118px; height: 118px; border-radius: 20px;
@@ -717,7 +720,7 @@ h1, h2, h3, h4 {
 
 .footer__social {
   display: inline-flex; align-items: center; justify-content: center;
-  width: 36px; height: 36px; border-radius: 9px;
+  width: 44px; height: 44px; border-radius: 10px;
   background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.8);
   transition: background 0.2s, color 0.2s, transform 0.15s;
   flex-shrink: 0;
@@ -902,3 +905,34 @@ html[lang="ar"] .footer__brand-name span { letter-spacing: 0.2em; }
   .btn:active, .store-cta:active, .nav__lang a:active { transform: none; }
 }
 [dir="rtl"] .contact-form input[type="email"] { direction: ltr; text-align: right; }
+[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
+
+.legal__back a { display: inline-flex; align-items: center; min-height: 44px; }
+.hero-card__tagline { display: block; }
+.footer__cookie { font-size: 0.78rem; text-underline-offset: 2px; }
+
+/* ===== HERO SPOTLIGHT: rotating LootPick and Open Chord cards ===== */
+.spotlight__slides { display: grid; }
+.spotlight__slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.5s ease, visibility 0s 0.5s; }
+.spotlight__slide.is-active { opacity: 1; visibility: visible; transition: opacity 0.5s ease; }
+.hero-card--oc {
+  background: linear-gradient(135deg, var(--oc-espresso) 0%, color-mix(in srgb, var(--oc-saddle) 45%, var(--oc-espresso)) 100%);
+  border-color: color-mix(in srgb, var(--oc-amber) 28%, transparent);
+}
+.hero-card--oc::before { background: radial-gradient(400px circle at var(--x,50%) var(--y,50%), color-mix(in srgb, var(--oc-amber) 14%, transparent) 0%, transparent 60%); }
+.hero-card--oc .hero-card__label { color: color-mix(in srgb, var(--oc-cream) 60%, transparent); }
+.hero-card--oc .hero-card__tagline { color: color-mix(in srgb, var(--oc-cream) 80%, transparent); }
+.hero-card--oc .hero-card__cta { color: var(--oc-amber); background: color-mix(in srgb, var(--oc-amber) 12%, transparent); }
+.hero-card--oc:hover .hero-card__cta { background: color-mix(in srgb, var(--oc-amber) 22%, transparent); }
+.hero-card__icon--oc { width: 177px; height: 118px; border-radius: 20px; object-fit: cover; }
+.spotlight__controls { display: flex; justify-content: center; align-items: center; gap: 0.25rem; margin-top: 0.75rem; }
+.spotlight__controls[hidden] { display: none; }
+.spotlight__btn { width: 44px; height: 44px; border: 0; background: none; cursor: pointer; display: grid; place-items: center; border-radius: 50%; color: rgba(255,255,255,0.7); transition: color 0.2s, background 0.2s; }
+.spotlight__btn:hover { color: #fff; background: rgba(255,255,255,0.08); }
+.spotlight__btn svg { width: 16px; height: 16px; fill: currentColor; }
+.spotlight__toggle .i-play { display: none; }
+.spotlight__toggle.is-paused .i-play { display: block; }
+.spotlight__toggle.is-paused .i-pause { display: none; }
+.spotlight__dot::before { content: ""; width: 10px; height: 10px; border-radius: 5px; background: rgba(255,255,255,0.35); transition: width 0.25s ease, background 0.25s ease; }
+.spotlight__dot[aria-current="true"]::before { width: 26px; background: var(--gold); }
+@media (prefers-reduced-motion: reduce) { .spotlight__btn:active { transform: none; } }

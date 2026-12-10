@@ -1,0 +1,23 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Local-only agent and test output
+.claude/settings.local.json
+.playwright/
+playwright-report/
+test-results/
+screenshots/
+renders/
+*.log
+
+# Secrets
+.env
+.env.*
+
+# Never needed here: the site has no build and no package manager
+node_modules/
+package-lock.json

@@ -2,7 +2,7 @@
 
 The visual tokens of oaktek.org. All of them live in `assets/css/style.css` under
 `:root`. Use the variable, never the raw value. Layout and components are in
-[design.md](./design.md); tone is in [voice.md](./voice.md).
+[design.md](./design.md) (the master reference: spacing, alignment, components, Arabic rules); tone is in [voice.md](./voice.md).
 
 ## Colour
 
@@ -19,6 +19,10 @@ The visual tokens of oaktek.org. All of them live in `assets/css/style.css` unde
 | `--text-muted` | `#5a5a5a` | Secondary text on light |
 | `--lp-green` | `#45FF00` | LootPick accent. Only for LootPick UI (live dot) |
 | `--lp-green-soft` | `#6ee06e` | Softer LootPick green |
+| `--lp-card-from`, `--lp-card-to` | `#0d1a0d`, `#1a2e1a` | LootPick hero card gradient |
+| `--oc-espresso`, `--oc-saddle` | `#2C1810`, `#8B4513` | Open Chord card base and gradient end |
+| `--oc-amber`, `--oc-chocolate` | `#E8A838`, `#D2691E` | Open Chord accent (amber) and fills (chocolate, never text) |
+| `--oc-cream` | `#FDF6EC` | Open Chord text on dark |
 | `--border` | `rgba(0,0,0,.08)` | Hairlines and card borders on light |
 
 Rules:
@@ -27,7 +31,8 @@ Rules:
   backgrounds. Gold text is fine on `--purple`.
 - Text on purple is `#fff`, or `rgba(255,255,255,.7)` for secondary copy.
 - LootPick green and the Open Chord browns appear only inside their own product
-  artwork, never as site chrome.
+  artwork and the home hero cards, never as site chrome. Open Chord values mirror
+  its app palette (`colors.ts`).
 - No new hex values in HTML or CSS. If a colour is missing, add a token first.
 - The browser chrome colour is `<meta name="theme-color" content="#321857">` on
   every page.

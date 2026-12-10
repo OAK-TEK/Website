@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>OAK TEK | Independent App Studio in Dubai</title>
-  <meta name="description" content="OAK TEK is an independent app studio in Dubai. LootPick is live on Android, iOS and web. Open Chord is out now, free on Android and iOS. Apps for the hobbies you love.">
+  <meta name="description" content="OAK TEK is an independent app studio in Dubai. LootPick is live on Android, iOS and web. Open Chord is free on Android and iOS. Apps for the hobbies you love.">
   <link rel="canonical" href="https://oaktek.org/">
   <link rel="alternate" hreflang="en" href="https://oaktek.org/">
   <link rel="alternate" hreflang="ar" href="https://oaktek.org/ar/">
@@ -19,6 +19,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OAK TEK">
   <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_AR">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="OAK TEK | Independent App Studio in Dubai">
@@ -48,7 +49,8 @@
   }
   </script>
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "WebSite", "name": "OAK TEK", "url": "https://oaktek.org/"}
+  {"@context": "https://schema.org", "@type": "WebSite", "name": "OAK TEK", "url": "https://oaktek.org/",
+    "inLanguage": ["en", "ar"]}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -92,15 +94,31 @@
           <p class="hero__ticker hero__ticker--live"><span class="hero__ticker-dot"></span>LootPick and Open Chord are out now on Android and iOS. <a href="/products/">See the apps</a></p>
         </div>
 
-        <a href="/lootpick/" class="hero-card" id="spotlight-card">
-          <span class="hero-card__top">
-            <span class="hero-card__label">Live on Android, iOS and web</span>
-            <span class="hero-card__badge">S-RANK</span>
-          </span>
-          <img src="/assets/img/lootpick-icon.png" alt="LootPick app icon" class="hero-card__icon" width="118" height="118">
-          <span class="hero-card__tagline">Don't ask if it's on sale. Ask if you should buy it.</span>
-          <span class="hero-card__cta">See what it does &rarr;</span>
-        </a>
+        <div class="spotlight" id="spotlight" role="group" aria-roledescription="carousel" aria-label="Our apps">
+          <div class="spotlight__slides">
+            <a href="/lootpick/" class="hero-card spotlight__slide is-active" id="spotlight-card">
+              <span class="hero-card__top">
+                <span class="hero-card__label">Live on Android, iOS and web</span>
+              </span>
+              <img src="/assets/img/lootpick-icon.png" alt="LootPick app icon" class="hero-card__icon" width="118" height="118">
+              <span class="hero-card__tagline">Don't ask if it's on sale. Ask if you should buy it.</span>
+              <span class="hero-card__cta">See what it does &rarr;</span>
+            </a>
+            <a href="/openchord/" class="hero-card hero-card--oc spotlight__slide" tabindex="-1">
+              <span class="hero-card__top">
+                <span class="hero-card__label">Out now on Android and iOS</span>
+              </span>
+              <img src="/assets/img/openchord-logo.png" alt="Open Chord logo, a guitar pick with strings" class="hero-card__icon hero-card__icon--oc" width="177" height="118">
+              <span class="hero-card__tagline">Learn guitar with no account and no subscription.</span>
+              <span class="hero-card__cta">See how it works &rarr;</span>
+            </a>
+          </div>
+          <div class="spotlight__controls" hidden>
+            <button type="button" class="spotlight__btn spotlight__toggle" data-pause="Pause rotation" data-play="Play rotation" aria-label="Pause rotation"><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg></button>
+            <button type="button" class="spotlight__btn spotlight__dot" aria-label="Show LootPick" aria-current="true"></button>
+            <button type="button" class="spotlight__btn spotlight__dot" aria-label="Show Open Chord" aria-current="false"></button>
+          </div>
+        </div>
       </div>
     </section>
 

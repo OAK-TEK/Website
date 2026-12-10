@@ -13,7 +13,7 @@ dependencies to install.
 
 - `assets/css/style.css`: all site styling, driven by CSS variables
 - `assets/css/legal.css`: extra styling for `/legal/` pages
-- `assets/js/main.js`: mobile nav, spotlight card, contact form
+- `assets/js/main.js`: mobile nav, rotating hero spotlight, contact form
 - `consent.js`: cookie banner, loads Google Analytics only after Accept
 
 ## Run it locally
@@ -34,6 +34,7 @@ submission only works on a Netlify deploy. Locally it shows the fallback path.
 | `/products/`, `/lootpick/`, `/openchord/` | `products/`, `lootpick/`, `openchord/` |
 | `/about/`, `/contact/` | `about/`, `contact/` |
 | `/blog/` | `blog/` |
+| `/ar/...` | `ar/` (Arabic twins of the main pages, the blog, the legal hub and the website privacy notice) |
 | `/legal/` | `legal/` (hub, then `lootpick/` and `openchord/` documents) |
 
 `app-ads.txt` sits at the root for AdMob verification. `sitemap.xml`, `robots.txt`
@@ -67,3 +68,5 @@ its "Effective Date" and `sitemap.xml` `lastmod`.
 - `OAK-TEK/Open-Chord`, `GameScout-App/GameScout-Repo`: the apps
 
 &copy; 2026 OAK TEK - FZCO. All rights reserved.
+
+Design rules (colour, spacing, alignment, components, Arabic) are in [docs/design.md](./docs/design.md).
