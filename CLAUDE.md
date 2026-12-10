@@ -17,6 +17,9 @@ small script. No framework, no build step, no package manager.
 - Ask before adding a dependency, a build step, a third-party script or anything that
   sends visitor data anywhere new.
 - Never push to `main` directly. Work on a branch and open a PR only when asked.
+- **Show before you ship (ATK, 2026-12-10).** Any redesign or customer-facing change (a page, copy,
+  layout, badge, blog post) must be rendered at 1280px and 390px and shown to ATK for visual
+  confirmation. Do not open a PR or merge it until ATK has confirmed.
 
 ## Non-negotiables
 

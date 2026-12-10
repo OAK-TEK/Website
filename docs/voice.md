@@ -17,6 +17,8 @@ blog. This is tone and word choice; the visual side is in [theme.md](./theme.md)
   studio, so write like people, not a corporation.
 - **Prefer full forms.** "do not", "we are", "it is". Contractions are acceptable in
   casual blog copy but never in legal text or buttons.
+- **Do not explain the obvious about Arabic.** Never say it is laid out right to left or
+  read right to left. Readers know (ATK, 2026-12-10).
 - **Honest about status.** Say exactly what is live and where. Never promise a
   date for an unreleased app.
 - **No fake urgency or superlatives.** No "best", "#1", "limited time".

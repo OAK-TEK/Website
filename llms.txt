@@ -6,7 +6,7 @@ We hit road bumps in our own hobbies, so we build the apps we wish existed, then
 
 ## Products
 
-- [LootPick](https://oaktek.org/lootpick/): Game price tracker. Add games to a watchlist, LootPick tracks prices across digital stores and notifies you when the deal is right. Every game gets a Buy Now Score from 0 to 100 with a Buy Now, Watch It or Wait verdict. Free to start. Live on Android, iOS and web.
+- [LootPick](https://oaktek.org/lootpick/): Game price tracker. Add games to a watchlist, LootPick tracks prices across digital stores and notifies you when the deal is right. Every game gets a Buy Now Score from 0 to 100 with a Buy Now, Watch It or Wait verdict. Free to start. Live on Android, iOS and web, in English and Arabic.
 - [Open Chord](https://oaktek.org/openchord/): Free guitar learning app for beginners. Chord diagrams, tuner, scales, modes, riffs, and ear training. No subscription and no paywalls; supported by ads. Learning progress is stored locally on device; anonymous usage analytics can be turned off in the app. Live now on Google Play at https://play.google.com/store/apps/details?id=com.oaktek.openchord and on the App Store at https://apps.apple.com/ae/app/open-chord-learn-guitar/id6802785798.
 
 ## Pages
@@ -15,6 +15,8 @@ We hit road bumps in our own hobbies, so we build the apps we wish existed, then
 - [Products](https://oaktek.org/products/): Both apps with platform availability and FAQ.
 - [About](https://oaktek.org/about/): Who we are and how we work.
 - [Blog](https://oaktek.org/blog/): Notes on building apps, game price tracking, and learning guitar.
+- [Blog: How friends can agree on a game to play together](https://oaktek.org/blog/agree-on-a-game-to-play-together/): How LootPick filters and Play Together help a group settle on a multiplayer game. LootPick is on the web, Android and iOS.
+- [Blog: Five problems Open Chord solves](https://oaktek.org/blog/problems-open-chord-solves/): How Open Chord handles daily practice, next steps, tuning, timing and revision for self-taught guitarists. Available on Android and iOS.
 - [Contact](https://oaktek.org/contact/): Email and social links.
 - [Legal](https://oaktek.org/legal/): Privacy policies, terms, and data deletion for both apps.
 
