@@ -936,7 +936,3 @@ html[lang="ar"] .footer__brand-name span { letter-spacing: 0.2em; }
 .spotlight__dot::before { content: ""; width: 10px; height: 10px; border-radius: 5px; background: rgba(255,255,255,0.35); transition: width 0.25s ease, background 0.25s ease; }
 .spotlight__dot[aria-current="true"]::before { width: 26px; background: var(--gold); }
 @media (prefers-reduced-motion: reduce) { .spotlight__btn:active { transform: none; } }
-
-.peerpush-badge { margin: 20px 0 0; }
-.peerpush-badge a { display: inline-block; }
-.peerpush-badge img { width: 230px; height: auto; display: block; }
