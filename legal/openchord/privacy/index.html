@@ -62,7 +62,7 @@
     <section class="legal">
       <div class="legal__inner">
         <div class="legal__meta"><strong>Open Chord</strong><br>
-      Effective Date: December 22, 2026<br>
+      Effective Date: December 24, 2026<br>
       Developer: OAK TEK - FZCO</div>
         <p>This Privacy Policy describes how OAK TEK - FZCO ("we," "us," or "our") handles information in connection with the Open Chord mobile application for Android and iOS ("the App"). We are the data controller for the information we collect through the App. Google, as the provider of the advertising service described below, decides for itself how it uses advertising data, and is responsible for that use.</p>
 
@@ -78,7 +78,7 @@
         <table>
         <tr><th>What</th><th>Who receives it</th><th>Can you stop it?</th></tr>
         <tr><td>Your progress, streaks and settings</td><td>Nobody. They stay on your device.</td><td>Yes, "Clear all data" or uninstall</td></tr>
-        <tr><td>Microphone audio for the tuner</td><td>Nobody. It is analysed on your device and never recorded.</td><td>Yes, revoke microphone permission</td></tr>
+        <tr><td>Microphone audio for the tuner and listening practice</td><td>Nobody. It is analysed on your device and never recorded.</td><td>Yes, revoke microphone permission</td></tr>
         <tr><td>Anonymous usage events and error details</td><td>PostHog, for us</td><td>Yes, analytics toggle in the App</td></tr>
         <tr><td>Crash reports (Android only)</td><td>Google Firebase Crashlytics, for us</td><td>No in-app switch. Uninstalling stops it.</td></tr>
         <tr><td>Advertising data (advertising ID, IP address, device details, ad interactions)</td><td>Google AdMob</td><td>Partly, through the consent choices and your device ad settings</td></tr>
@@ -92,10 +92,12 @@
         <p>The App's instrument sounds are built into the App, so they are never downloaded and contain no information about you.</p>
 
         <h2>Home Screen and Lock Screen Widgets</h2>
-        <p>So that the App's widgets can show your practice without the App being open, the App keeps a small copy of what they display: your current streak and the last seven days, your next practice step for today, and the Chord of the Day for the coming weeks. On Android this copy is kept in the App's private storage. On iOS it is kept in a storage area that only the App and its widgets can read. It never leaves your device and is not transmitted to us. Using "Clear all data" resets it, and uninstalling the App removes it.</p>
+        <p>So that the App's widgets can show your practice without the App being open, the App keeps a small copy of what they display: your current streak and the last seven days, your next practice step for today, the tuning you chose, and the Chord of the Day for the coming weeks. On Android this copy is kept in the App's private storage. On iOS it is kept in a storage area that only the App and its widgets can read. It never leaves your device and is not transmitted to us. Using "Clear all data" resets it, and uninstalling the App removes it. On Android the Tuner widget also remembers which strings were in tune the last time you used it. This is replaced the next time you tune and removed when you uninstall the App. The Today's Practice card on your Lock Screen is made on your device from your practice list.</p>
 
         <h2>Microphone Access</h2>
-        <p>The App includes an instrument tuner that requires access to your device's microphone to detect pitch in real time. All audio captured by the microphone is analysed entirely on your device using on-device signal processing. No audio is recorded, stored, cached, or transmitted to any server, third party, or external service at any time. Microphone access is used solely for the tuner and for no other purpose. You can revoke microphone permission at any time through your device settings without affecting any other feature of the App.</p>
+        <p>The App uses your device's microphone only for features that listen to your guitar: the tuner, Note Hunt, and Listen mode in Rhythm Challenge and the Chord Change Trainer. Audio is analysed on your device as you play. It is not recorded or saved, and it is never sent to us or to anyone else. The App keeps only results, such as your score.</p>
+        <p><strong>Tuning without opening the App.</strong> If you start tuning from the Tuner widget (Android) or the Tune control (iPhone with iOS 18 or later), the App listens while it is closed. On Android the widget shows a Stop button, and so does a notification with the note being played, if you allow notifications. On iPhone a Live Activity shows the note and a Stop button. The notification and the Live Activity can be seen on your Lock Screen. Listening stops when you tap Stop, when you open the App, after 2 minutes without hearing a string, or after 10 minutes in all.</p>
+        <p>The App asks for your permission before it listens, and you can withdraw it at any time in your device settings. The tuner and Note Hunt need the microphone. Rhythm Challenge and the Chord Change Trainer switch to tapping without it, and the rest of the App is not affected.</p>
 
         <h2>Daily Reminder</h2>
         <p>If you turn on the daily practice reminder, the App asks your device for permission to show notifications and schedules a notification on your device at the time you choose. The reminder is created and shown entirely on your device. No information about it is sent to us or to anyone else. You can turn it off in the App or in your device settings.</p>
@@ -111,6 +113,8 @@
         <li>Starting, completing, or leaving a lesson section, practice activity, or challenge, how long you spent, and the self-rating you give a completed challenge</li>
         <li>Completing a practice session, and its length</li>
         <li>Finishing a Test round, with its topic, its difficulty level, the share of questions you answered correctly on the first try, and how long the round took. We do not record which questions you were asked, which answers you gave, or which chords, scales, or tunings were involved</li>
+        <li>Using games, songs, tips and study tools: which one, its level, your score, how long you spent, and whether a challenge was scored by microphone or by taps</li>
+        <li>Your level and points totals, rewards you select, your light or dark theme, your weekly summary, and whether you turn on or open the daily reminder</li>
         <li>Using the tuner or metronome, the tuning or tempo, and for how long</li>
         <li>Reaching or losing a practice streak</li>
         <li>Moving between screens and tabs, opening the chord library or a profile section, tapping the continue card, and playing the chord of the day</li>
@@ -209,6 +213,7 @@
 
         <h3>Change History</h3>
         <ul>
+        <li><strong>December 24, 2026.</strong> Corrected the Microphone Access section: besides the tuner, Note Hunt and the Listen modes use the microphone, and the Tuner widget and Tune control can listen while the App is closed. Added what the widgets and Today's Practice card use, and completed the list of analytics events.</li>
         <li><strong>December 22, 2026.</strong> Described the small copy of your streak, today's practice step and the Chord of the Day that the App keeps on your device for its Home Screen and Lock Screen widgets. Removed the section on downloading instrument sounds from jsDelivr: the sounds are now built into the App, so the App no longer contacts jsDelivr.</li>
         <li><strong>October 14, 2026.</strong> Added the Test feature to the list of analytics events: one anonymous event when you finish a Test round, with its topic, level, first-try score, and duration, and nothing about the individual questions or answers. Clarified that your Test answer history is stored only on your device.</li>
         <li><strong>October 3, 2026.</strong> Confirmed that PostHog processes analytics data under a signed data processing agreement. Replaced the fixed 12-month analytics retention statement with a statement of how long we actually keep the data.</li>
