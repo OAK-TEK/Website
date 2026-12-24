@@ -226,8 +226,8 @@ Always test 1280px and 390px, in English and Arabic.
 ## Assets (`assets/img/`)
 
 `oak-tek-logo-purple` and `-white` (png and jpg), `favicon.jpg`, `og-image.jpg`,
-`lootpick-icon.png` (square), `openchord-logo.png` (3:2, brown and gold background
-baked in), `screens/` (WebP, width and height set). Every image has `width`,
+`lootpick-icon.png` (square), `openchord-logo.png` (3:2, pick and wordmark, hero card),
+`openchord-icon.png` (square pick, every small slot), `screens/` (WebP, width and height set). Every image has `width`,
 `height` and `alt`; below the fold add `loading="lazy"`.
 
 ## Checks before merging

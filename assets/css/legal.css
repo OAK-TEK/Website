@@ -57,7 +57,6 @@
   font-size: 1.2rem; margin-bottom: 0.9rem;
 }
 .legal-group__title img { width: 30px; height: 30px; border-radius: 7px; flex-shrink: 0; }
-.legal-group__title img.oc { border-radius: 0; object-fit: contain; width: 26px; height: 30px; }
 
 .legal-links { list-style: none; display: grid; gap: 0.7rem; }
 .legal-links a {

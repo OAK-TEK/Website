@@ -17,8 +17,9 @@ We hit road bumps in our own hobbies, so we build the apps we wish existed, then
 - [Blog](https://oaktek.org/blog/): Notes on building apps, game price tracking, and learning guitar.
 - [Blog: How friends can agree on a game to play together](https://oaktek.org/blog/agree-on-a-game-to-play-together/): How LootPick filters and Play Together help a group settle on a multiplayer game. LootPick is on the web, Android and iOS.
 - [Blog: Five problems Open Chord solves](https://oaktek.org/blog/problems-open-chord-solves/): How Open Chord handles daily practice, next steps, tuning, timing and revision for self-taught guitarists. Available on Android and iOS.
+- [Blog: How to track game prices across stores](https://oaktek.org/blog/how-to-track-game-prices/): Why prices differ between stores, what price history shows, and how to set alerts.
 - [Contact](https://oaktek.org/contact/)
-- [العربية (Arabic)](https://oaktek.org/ar/): Arabic versions of the home, products, LootPick, Open Chord, about, contact, blog and legal hub pages and the website privacy notice. The LootPick and Open Chord legal documents stay in English.: Email and social links.
+- [العربية (Arabic)](https://oaktek.org/ar/): Arabic versions of the home, products, LootPick, Open Chord, about, contact, blog and legal hub pages and the website privacy notice. The LootPick and Open Chord legal documents stay in English.
 - [Legal](https://oaktek.org/legal/): Privacy policies, terms, and data deletion for both apps.
 
 ## Legal
