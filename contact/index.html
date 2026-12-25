@@ -76,13 +76,13 @@
             <input type="hidden" name="form-name" value="contact">
             <p hidden><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
             <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Your full name" required autocomplete="name">
+            <input type="text" id="name" name="name" placeholder="Your full name" required autocomplete="name" maxlength="100">
 
             <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+            <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" maxlength="254">
 
             <label for="message">Message</label>
-            <textarea id="message" name="message" placeholder="What can we help you with?" required></textarea>
+            <textarea id="message" name="message" maxlength="5000" placeholder="What can we help you with?" required></textarea>
 
             <button type="submit" class="btn btn--primary">Send message</button>
             <p class="contact-note">We use your details only to reply. See our <a href="/legal/oaktek/privacy/">privacy notice</a>.</p>
