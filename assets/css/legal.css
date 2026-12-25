@@ -13,7 +13,7 @@
 .legal__inner p { line-height: 1.8; margin-bottom: 1rem; color: #333; }
 .legal__inner ul, .legal__inner ol { margin: 0 0 1.15rem 1.4rem; }
 .legal__inner li { line-height: 1.75; margin-bottom: 0.5rem; color: #333; }
-.legal__inner a { color: var(--purple); text-decoration: underline; text-underline-offset: 2px; }
+.legal__inner a { color: var(--purple); text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
 .legal__inner strong, .legal__inner b { font-weight: 600; }
 
 .legal__inner table {
@@ -138,3 +138,6 @@
 /* Wide policy tables scroll inside their wrapper instead of the page */
 .legal__inner .tbl { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .legal__inner .tbl table { min-width: 34rem; }
+
+/* Four-column tables fit a 320px phone only with tighter cells. */
+@media (max-width: 360px) { .legal__inner table th, .legal__inner table td { padding-left: 0.25rem; padding-right: 0.25rem; } }
